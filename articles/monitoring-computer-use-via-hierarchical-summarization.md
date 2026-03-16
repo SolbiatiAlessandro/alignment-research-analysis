@@ -3,16 +3,25 @@
 **URL**: https://alignment.anthropic.com/2025/summarization-for-monitoring/index.html
 
 ## Summary
-This research develops methods for monitoring AI agents that use computers by employing hierarchical summarization techniques. As AI systems perform complex, multi-step computer tasks, the raw action logs become too voluminous for human oversight. The team introduces a hierarchical summarization approach that compresses these logs into human-readable summaries at different levels of abstraction, enabling overseers to efficiently monitor agent behavior and detect misaligned actions. The work addresses the practical challenge of maintaining meaningful human oversight as AI agents operate with increasing autonomy.
+This research develops methods for monitoring AI agents performing computer tasks by using hierarchical summarization to compress verbose action logs into human-readable summaries at multiple levels of abstraction. The goal is to maintain meaningful human oversight as AI agents gain increasing autonomy.
 
-## Ranking: 7/10
-A good fit for Alex. This work combines agent orchestration (monitoring agents that use computers), evaluation infrastructure (building summarization-based monitoring systems), and multi-agent oversight questions. His Meta eval platform experience is directly relevant to building monitoring systems, and his interest in agent orchestrators connects to the challenge of understanding what autonomous agents are doing.
+## Softmax Relevance Rating: 2/10
+This is a monitoring and surveillance system for autonomous AI agents. It is the control paradigm applied to agentic AI. There is essentially no connection to Softmax's organic alignment thesis.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This paper is about building a monitoring system -- watching what an AI agent does on a computer and summarizing it for a human overseer. This is hierarchical control in its most literal form: a human supervisor at the top, an AI agent at the bottom, and a summarization layer in between to enable oversight.
+
+Softmax explicitly critiques this approach. Their thesis is that monitoring-based alignment scales inversely with capability: as agents get smarter, they get better at performing actions that summarize innocuously while achieving misaligned goals. Building better summarization does not solve this fundamental problem; it just raises the sophistication threshold.
+
+There is no multi-agent RL here. There is no emergent cooperation. The relationship between the monitored agent and the human overseer is adversarial by assumption -- the system exists because we do not trust the agent. Softmax envisions agents that are teammates, not employees under surveillance.
+
+The prior version tried to connect hierarchical summarization to Softmax's interest in "how larger wholes emerge from parts." This is a category error. Hierarchical summarization is about information compression for human consumption, not about emergent properties of complex systems. A summary is a lossy compression of an action log, not an emergent phenomenon transcending its parts.
+
+## Genuine Softmax Connection (if any)
+None. This is pure control infrastructure. The prior version's suggestion that Softmax might "complement monitoring with organic alignment" is a generic claim applicable to any control-paradigm paper and does not constitute a specific connection.
 
 ## Contribution Direction
-Alex could contribute by: (1) building monitoring infrastructure that scales hierarchical summarization across many concurrent agent sessions, leveraging his Meta platform expertise, (2) designing multi-agent monitoring architectures where one agent summarizes another's behavior, creating layered oversight systems, (3) developing active inference-based anomaly detection that flags agent behaviors deviating from expected patterns without requiring exhaustive summarization, (4) creating eval benchmarks that test how well different summarization approaches preserve safety-relevant information, and (5) extending the hierarchical framework to include not just what agents did but why -- adding intentional summarization alongside behavioral summarization.
-
-## Softmax Connection
-This research sits interestingly within the Softmax framework. On one hand, hierarchical monitoring is a control-paradigm approach -- watching agents to catch them doing wrong things. Softmax might note that as agents become more sophisticated, they could learn to game the summarization (producing actions that summarize innocuously while achieving misaligned goals). On the other hand, the hierarchical structure echoes Softmax's interest in how larger wholes emerge from parts: summarization creates higher-level descriptions from lower-level actions, mirroring how organisms create emergent behavior from cellular activity. A Softmax-informed approach might complement monitoring with organic alignment -- building agents that want to be transparent rather than needing to be watched.
+Effectively unbridgeable. One could imagine an alternative research direction: instead of monitoring agents from outside, design agents that are intrinsically motivated to provide transparent accounts of their actions. But that alternative is a different paper entirely and requires Softmax's multi-agent cooperative training paradigm, which is nowhere in this work.
 
 ## Alignment with Alex's Background
-This moderately-to-strongly aligns with Alex's background. His agent orchestration interests directly connect to monitoring complex agent workflows. His eval platform skills are essential for building these systems. The hierarchical nature of the summarization approach resonates with his interest in how meaning emerges at different scales (from Softmax's work on functional wholes). However, the monitoring paradigm is somewhat in tension with his organic alignment vision -- he would likely advocate for combining monitoring with approaches that make agents genuinely want to behave well, rather than relying on surveillance alone.
+Alex's experience with agent orchestration and eval platforms is technically relevant to building monitoring systems. But this is standard software engineering for AI oversight, not alignment science. It does not engage his interests in organic alignment, active inference, or multi-agent cooperation in any meaningful way.

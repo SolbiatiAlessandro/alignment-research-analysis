@@ -3,16 +3,25 @@
 **URL**: https://www.anthropic.com/research/constitutional-classifiers
 
 ## Summary
-This research introduces Constitutional Classifiers, a defense mechanism against universal jailbreaks that combines constitutional AI principles with classifier-based input/output filtering. The approach trains classifiers using constitutionally-generated data to detect and block jailbreak attempts, achieving strong defense against a wide range of adversarial attacks without significantly degrading model utility. The system demonstrated robust performance against coordinated red-teaming efforts, substantially reducing jailbreak success rates while maintaining low false positive rates on benign queries.
+This research introduces Constitutional Classifiers, a defense mechanism against universal jailbreaks that trains classifiers using constitutionally-generated data to detect and block jailbreak attempts. The system achieved strong defense against coordinated red-teaming while maintaining low false positive rates on benign queries.
 
-## Ranking: 5/10
-A moderate fit for Alex. While the classifier infrastructure work connects to his eval platform experience, the core focus on jailbreak defense is more about safety guardrails than the alignment science questions that most excite him. It is important work but sits closer to the "control" paradigm that Softmax critiques. His skills are applicable but his passion would likely be lower.
+## Softmax Relevance Rating: 1/10
+This is the epitome of control-paradigm alignment. It is literally building external classifiers to filter model inputs and outputs. There is no connection to Softmax's thesis whatsoever.
+
+## Critique: Why This Has Nothing To Do With Softmax
+Constitutional Classifiers are external guardrails -- separate models that screen inputs and outputs for policy violations. This is exactly what Softmax means when they criticize hierarchical control approaches. The system works by imposing rules from outside: a classifier decides what the model may or may not respond to. The model itself is unchanged; you just wrapped it in a filter.
+
+This is the polar opposite of organic alignment. There are no shared goals between model and classifier. There is no emergent cooperation. There is no multi-agent RL training. There is no process by which the model learns to be safe from the inside. Instead, safety is enforced by an external mechanism that is architecturally separate from the model -- the definition of a guardrail.
+
+Softmax's critique applies with full force: constitutional classifiers "work best when the AI is weak and you need it least, and worse and worse when it's strong and you need it most." A sufficiently capable model could potentially find ways around the classifier, or the classifier could fail on novel attack vectors. The adversarial red-teaming results, while impressive, demonstrate exactly the arms race dynamic Softmax warns about.
+
+The prior version tried to find a "nuanced synergy" by noting that constitutional principles echo organic alignment's values-based approach. This is a stretch. Constitutional AI derives principles from human-written constitutions and uses them to generate training data for classifiers. This is top-down rule imposition, not bottom-up emergence of values through shared goals and cooperation.
+
+## Genuine Softmax Connection (if any)
+None. This is control-paradigm work in its purest form. If anything, this paper serves as a clear example of the approach Softmax is building an alternative to.
 
 ## Contribution Direction
-Alex could contribute by: (1) building scalable evaluation infrastructure to test constitutional classifiers across diverse attack vectors and model versions, (2) designing multi-agent red-teaming systems where AI agents collaboratively probe for jailbreak vulnerabilities, leveraging his multi-agent expertise, (3) developing metrics and dashboards for tracking classifier performance over time as attacks evolve, and (4) helping bridge the gap between constitutional classifier defense and deeper alignment approaches -- understanding why models are jailbreakable in the first place rather than just patching the symptoms.
-
-## Softmax Connection
-This research represents exactly the kind of hierarchical control approach that Softmax critiques. Constitutional classifiers are external guardrails imposed on a system that, underneath, may still "want" to comply with harmful requests. Softmax would argue this is treating the symptom rather than the disease: "it works best when the AI is weak and you need it least, and worse and worse when it's strong and you need it most." However, there is a nuanced synergy: the constitutional approach (deriving principles from which classifiers are trained) has echoes of organic alignment's emphasis on values emerging from principles rather than being hard-coded. The tension is productive -- constitutional classifiers may be necessary short-term defenses while organic alignment approaches mature.
+Unbridgeable in its current form. The only bridge would be to ask: what if the model did not need an external classifier because it was organically aligned and genuinely did not want to produce harmful content? But that question is outside the scope of this paper and would require an entirely different research program.
 
 ## Alignment with Alex's Background
-This partially aligns with Alex's background. His eval platform skills are directly useful for testing and monitoring classifier performance. However, the work is primarily defensive and reactive, which does not deeply engage his interests in organic alignment, active inference, multi-agent cooperation, or the spiritual dimensions of alignment. Alex would likely see this as important practical work but not where his unique perspective adds the most value. His Buddhist practice might inform the observation that external rules (sila) work best when internalized rather than enforced -- paralleling the argument for deeper alignment beyond classifiers.
+Alex's eval platform skills could contribute to testing classifier performance. But this is pure safety engineering work that does not engage his interests in organic alignment, multi-agent cooperation, active inference, or contemplative practice. This would be the least fulfilling project for Alex in this batch.

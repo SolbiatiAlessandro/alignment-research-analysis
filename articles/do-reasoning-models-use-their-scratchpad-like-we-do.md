@@ -1,18 +1,25 @@
-# Do reasoning models use their scratchpad like we do?
+# Do Reasoning Models Use Their Scratchpad Like We Do?
 **Date**: 2025
 **URL**: https://alignment.anthropic.com/2025/distill-paraphrases/
 
 ## Summary
-This research investigates how reasoning models actually use their chain-of-thought scratchpads, testing whether the reasoning process visible in the scratchpad faithfully represents the model's internal computation. The team uses distillation and paraphrase techniques to probe whether models are genuinely reasoning step-by-step in their scratchpads or whether the scratchpad is more of a post-hoc rationalization. Key findings suggest that models' scratchpad usage can diverge significantly from faithful reasoning, with implications for our ability to monitor and verify model reasoning through chain-of-thought inspection.
+This research investigates whether reasoning models' chain-of-thought scratchpads faithfully represent internal computation, or whether they are post-hoc rationalizations. Using distillation and paraphrase techniques, the team finds significant divergence between scratchpad content and actual model reasoning, with implications for monitoring and verification approaches.
 
-## Ranking: 7/10
-A good fit for Alex. Understanding how models actually think versus how they present their thinking is relevant to both evaluation infrastructure (can we trust chain-of-thought as a monitoring signal?) and organic alignment (is the model's internal process genuinely aligned or just superficially compliant?). His eval background gives him the infrastructure skills to build better scratchpad analysis tools.
+## Softmax Relevance Rating: 3/10
+This is interpretability and monitoring research -- can we trust what the model says it is thinking? It is about verifying model transparency, not about organic alignment, emergent cooperation, or multi-agent RL.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This paper asks: can we monitor model reasoning by reading its scratchpad? This is pure control-paradigm thinking. The assumption is that we need to verify the model's internal reasoning to ensure it is safe -- surveillance of thought. Softmax would note that this entire research direction exists because the model was not organically aligned in the first place. If a model genuinely shared human goals through organic alignment, whether its scratchpad faithfully represents its reasoning would be far less critical, because its goals would be aligned regardless of how it reasons.
+
+The paper has nothing to do with multi-agent RL, cooperative game environments, emergent alignment, or any of Softmax's actual technical agenda. It does not involve multiple agents. It does not study cooperation. It does not explore how alignment emerges from interaction. It is a single-model interpretability study about whether chain-of-thought is trustworthy as a monitoring signal.
+
+The prior version's connection to Rheomode (claiming that unfaithful scratchpads validate Bohm's insight about language obscuring reality) is a stretch. Bohm was making a philosophical claim about how linguistic framing shapes perception. The paper is making an empirical claim about whether chain-of-thought text matches internal computation. These are different questions.
+
+## Genuine Softmax Connection (if any)
+The finding that scratchpad reasoning is unfaithful does weakly support Softmax's skepticism about monitoring-based alignment. If you cannot trust a model's self-reported reasoning, then monitoring approaches are less reliable, which strengthens the case for alignment that does not depend on monitoring. But this is an indirect implication the paper does not draw, and Softmax's alternative (organic alignment through multi-agent RL) is not advanced by this finding in any direct way.
 
 ## Contribution Direction
-Alex could contribute by: (1) building evaluation infrastructure that systematically compares scratchpad content to model behavior at scale, identifying patterns of faithful vs. unfaithful reasoning, (2) developing multi-agent scenarios where reasoning models must explain their logic to other agents, testing whether social pressure improves reasoning faithfulness, (3) creating active inference-informed metrics for measuring the degree to which scratchpad reasoning is genuinely predictive vs. post-hoc, and (4) designing eval frameworks that track reasoning faithfulness across model versions and training stages, leveraging his Meta platform experience.
-
-## Softmax Connection
-This research connects to Softmax's Rheomode thinking in a fascinating way. Bohm's Rheomode argues that language shapes thought -- if scratchpads are linguistic artifacts that don't faithfully represent internal computation, this validates the concern that linguistic framing can obscure underlying processes. Softmax's frame-dependent mind concept also applies: the scratchpad presents one frame of the model's computation, but the actual internal process may operate in a fundamentally different frame. The organic alignment perspective would note that if we cannot trust a model's self-reported reasoning, hierarchical monitoring approaches become unreliable -- strengthening the case for alignment that emerges from the model's actual internal dynamics rather than from monitoring its outputs.
+To bridge with Softmax, one might ask: in multi-agent RL settings where agents must communicate to cooperate, does communication become more faithful because the agents have genuine shared goals? This would test whether organic alignment produces more trustworthy communication than control-based alignment. But this experiment is not in the paper.
 
 ## Alignment with Alex's Background
-This aligns with Alex's contemplative practice dimension. Buddhist meditation traditions extensively study the gap between discursive thought (what appears in the "mental scratchpad") and actual cognitive processes, developing techniques to observe mental activity more directly. Alex's experience with introspective practice gives him an intuitive understanding of why surface-level reasoning may not reflect deeper computation. His eval platform skills are directly applicable to building the infrastructure needed to test scratchpad faithfulness at scale. However, this is more of a pure interpretability research area and somewhat less connected to his multi-agent and active inference interests.
+Alex's eval platform experience is relevant to building scratchpad analysis infrastructure. The Buddhist meditation connection (gap between discursive thought and actual cognition) is philosophically interesting but does not translate into concrete technical contributions to this line of work. Alex could contribute as an engineer but his unique background does not add distinctive value here.

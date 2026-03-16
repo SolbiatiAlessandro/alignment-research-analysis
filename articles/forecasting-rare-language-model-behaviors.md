@@ -3,16 +3,27 @@
 **URL**: https://www.anthropic.com/research/forecasting-rare-behaviors
 
 ## Summary
-This research develops methods for forecasting rare but potentially dangerous behaviors in language models before they occur in deployment. The work addresses the fundamental challenge that the most concerning model behaviors may be extremely rare, making them difficult to discover through standard testing. The team proposes statistical and machine learning techniques to predict the likelihood and nature of rare behaviors by extrapolating from more common behavioral patterns, enabling proactive safety interventions rather than reactive incident response.
+This research develops methods for predicting rare but potentially dangerous language model behaviors before they occur in deployment. The team proposes statistical and ML techniques to extrapolate from common behavioral patterns to predict the likelihood and nature of rare dangerous behaviors, enabling proactive safety interventions.
 
-## Ranking: 7/10
-A good fit for Alex. Forecasting rare behaviors is fundamentally an evaluation infrastructure problem -- how do you build systems that can detect low-probability events before they cause harm? This maps well onto his Meta eval platform experience. The statistical methodology connects to his ML research comfort, and the proactive nature of the work aligns with his desire for AI systems that are safe by design rather than safe by patch.
+## Softmax Relevance Rating: 3/10
+This is a statistical prediction problem for tail-risk behaviors. It is about forecasting failure modes, not about building systems that do not fail through organic alignment.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This paper asks: given that dangerous model behaviors are rare, how do we predict them before they happen? The methodology is statistical extrapolation from observed behavioral distributions. This is fundamentally a risk management exercise within the existing deployment paradigm -- build model, deploy model, monitor for rare bad outcomes, predict them in advance.
+
+Softmax's thesis is not about better prediction of failure modes. It is about building systems that do not develop failure modes in the first place because they are organically aligned through shared goals and cooperative training. Forecasting rare behaviors is treating the symptoms of misalignment, not addressing the root cause.
+
+There is no multi-agent RL in this paper. No cooperative games. No emergent alignment. No organic processes. It is applied statistics for safety -- useful, but orthogonal to Softmax's research agenda.
+
+The prior version claimed that "organic alignment is more robust to rare scenarios because a genuinely aligned agent generalizes its values to novel situations." This is a Softmax talking point applied without evidence. We have no empirical demonstration that organically aligned agents are more robust to rare scenarios than RLHF-aligned agents. The claim is a hypothesis, not a connection.
+
+The connection to non-stationary environments (a Softmax interest) is superficial. Softmax cares about non-stationarity because it creates challenges for multi-agent cooperation. This paper cares about non-stationarity because deployment contexts shift. These are different concerns.
+
+## Genuine Softmax Connection (if any)
+Minimal. The paper implicitly acknowledges that current alignment approaches have long tails of dangerous behavior, which is consistent with Softmax's critique. But this acknowledgment is shared by the entire AI safety field and is not specific to Softmax's framework.
 
 ## Contribution Direction
-Alex could contribute by: (1) building scalable evaluation infrastructure for generating and testing large numbers of diverse scenarios to surface rare behaviors, drawing on his Meta platform experience, (2) developing multi-agent simulation frameworks where agents interact in ways designed to trigger rare behavioral modes, using his multi-agent expertise, (3) applying active inference frameworks to model the conditions under which rare behaviors become more likely -- understanding the agent's belief states that precede dangerous actions, (4) creating statistical tools for extrapolating from observed behavioral distributions to predict unseen tail behaviors, and (5) designing eval benchmarks that specifically target the long tail of model behavior space.
-
-## Softmax Connection
-This research connects to Softmax's concerns about the limitations of control-based alignment. Rare dangerous behaviors are, in a sense, the edge cases where control fails -- situations not anticipated by the rules. Softmax would argue that organic alignment is more robust to rare scenarios because a genuinely aligned agent generalizes its values to novel situations, while a control-aligned agent may only be safe in scenarios covered by its training. The forecasting approach could be complementary to organic alignment: use forecasting to identify the frontier of rare risks, then design organic alignment training that specifically addresses those scenarios. Softmax's emphasis on non-stationary environments is also relevant -- rare behaviors may become more common as deployment contexts shift.
+One could propose using rare behavior forecasting as a benchmark for comparing alignment approaches: do organically aligned agents have thinner tails of dangerous behavior than control-aligned agents? This would be a useful test of Softmax's thesis, but it requires organic alignment to be sufficiently developed to produce testable agents, which it is not yet.
 
 ## Alignment with Alex's Background
-This aligns well with Alex's technical background, especially his eval platform expertise and comfort with ML research methodology. The challenge of predicting rare events from limited data connects to his interest in how agents navigate uncertainty (active inference). His Buddhist practice might contribute the insight that rare catastrophic events often arise from subtle causes that accumulate over time -- paralleling Buddhist teachings on karma as the accumulation of tendencies. His Softmax work on non-stationary environments provides a framework for understanding how rare behaviors emerge as contexts shift.
+Alex's eval platform experience and ML research comfort are relevant to the statistical methodology. But forecasting rare behaviors is a specialized statistical problem that does not particularly leverage his multi-agent, active inference, or contemplative practice background.
