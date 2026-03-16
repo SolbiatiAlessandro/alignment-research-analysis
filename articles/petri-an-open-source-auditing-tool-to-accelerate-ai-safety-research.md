@@ -1,0 +1,18 @@
+# Petri: An Open-Source Auditing Tool to Accelerate AI Safety Research
+**Date**: 2025
+**URL**: https://alignment.anthropic.com/2025/petri/
+
+## Summary
+Anthropic released Petri, an open-source tool designed to accelerate AI safety research by providing a standardized framework for auditing model behavior. Petri enables researchers to systematically test models against safety-relevant scenarios, track behavioral changes across model versions, and share reproducible evaluation results. The tool includes modular evaluation suites, visualization capabilities, and integration with common ML workflows. Petri aims to lower the barrier to entry for alignment research by providing production-quality evaluation infrastructure to the broader research community.
+
+## Ranking: 9/10
+Exceptional fit for Alex. Petri is essentially an open-source AI evaluation platform for safety research -- this is almost exactly what Alex builds at Meta, but oriented toward the alignment problem he cares most about. His experience building production-grade evaluation infrastructure gives him rare and directly applicable expertise. Contributing to or extending Petri could serve as both a demonstration of his capabilities to Anthropic and a meaningful contribution to the alignment research ecosystem. The open-source nature also aligns with his desire to do research that helps people broadly.
+
+## Contribution Direction
+Alex could contribute by: (1) directly contributing to Petri's codebase, bringing his Meta-scale evaluation infrastructure expertise to improve performance, reliability, and scalability; (2) designing new evaluation modules that test for organic alignment properties -- cooperation, genuine goal-sharing, emergent collective behavior -- extending Petri beyond traditional safety testing; (3) building multi-agent evaluation capabilities into Petri, enabling researchers to test how models behave in collaborative and competitive multi-agent settings; (4) integrating active inference-based evaluation methods that probe model internal states and belief structures, not just behavioral outputs. This is the most concrete "portfolio piece" opportunity for Alex -- contributing to Petri demonstrates his skills to Anthropic while advancing alignment research.
+
+## Softmax Connection
+Petri represents infrastructure that could bridge the gap between Softmax's theoretical framework and empirical testing. Currently, Softmax's organic alignment ideas are tested primarily in multi-agent RL simulations. Petri could be extended to test organic alignment properties in large language models: Do models show signs of genuine cooperative intent? Do they develop stable character traits that persist under stress? Do they exhibit the kind of mutual interdependence that organic alignment predicts? An organic alignment evaluation suite built on Petri would bring Softmax's ideas into contact with the most capable AI systems, testing whether organic alignment is possible at the LLM scale.
+
+## Alignment with Alex's Background
+Near-perfect alignment. Building AI evaluation infrastructure is literally Alex's job at Meta, and Petri is an AI evaluation infrastructure project focused on safety -- the intersection of his technical expertise and his alignment aspirations. His experience with production-scale systems means he can contribute meaningfully to Petri's architecture, not just use it. His desire to join Anthropic's alignment science team is well-served by demonstrating his capabilities through Petri contributions. The open-source nature aligns with his values of research that helps people. This is perhaps the single most actionable opportunity for Alex to demonstrate his fit for Anthropic while advancing his organic alignment research agenda.
