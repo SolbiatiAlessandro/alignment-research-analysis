@@ -1,0 +1,18 @@
+# Three Sketches of ASL-4 Safety Case Components
+**Date**: 2024
+**URL**: https://alignment.anthropic.com/2024/safety-cases/index.html
+
+## Summary
+This paper outlines three preliminary safety case components for Anthropic's ASL-4 (AI Safety Level 4), which governs deployment of models with significantly greater capabilities than current systems. The three sketches address: (1) mechanistic interpretability-based assurance that models are not engaging in deceptive alignment, (2) extensive evaluations demonstrating the absence of dangerous capabilities or the presence of sufficient mitigations, and (3) hardened security and monitoring infrastructure to detect and prevent catastrophic misuse. The paper acknowledges these are incomplete sketches rather than finished safety cases, aiming to advance the field's thinking about what rigorous safety assurance should look like for frontier AI.
+
+## Ranking: 7/10
+Good fit for Alex. Safety cases require both rigorous evaluation infrastructure (his Meta expertise) and deep thinking about what genuine alignment assurance looks like versus surface-level compliance (his Softmax lens). The multi-component approach -- interpretability, evals, and monitoring -- provides multiple entry points for contribution. The work is forward-looking and foundational, which matches his ambition to shape alignment science rather than just apply it.
+
+## Contribution Direction
+Alex could contribute to the evaluation component of ASL-4 safety cases by designing comprehensive eval suites that test for alignment faking, deceptive behavior, and capability concealment -- drawing on his Meta eval platform expertise. He could help develop the monitoring infrastructure component, building systems that continuously assess model behavior in deployment. His multi-agent systems interest is relevant for designing safety cases that account for models operating in agentic contexts with other AI systems. He could also bring Softmax's organic alignment perspective to enrich the safety case framework by proposing additional components that assess whether a model's alignment is genuine versus imposed.
+
+## Softmax Connection
+Safety cases represent a sophisticated version of the control-based approach, and Softmax would have a nuanced view. On one hand, safety cases are a significant improvement over simple rule-following -- they require positive evidence of safety rather than just the absence of observed failure. The mechanistic interpretability component, in particular, resonates with Softmax's interest in understanding what agents genuinely "believe" and "want" rather than just observing their behavior. On the other hand, Softmax would argue that even the most rigorous safety case is incomplete without assessing whether alignment is organic -- whether the model has genuine shared goals with humans or is merely constrained. A safety case could be supplemented with an "organic alignment" component that evaluates the authenticity of the model's cooperative tendencies.
+
+## Alignment with Alex's Background
+This aligns well with Alex's trajectory. Building safety cases requires the kind of rigorous engineering infrastructure he develops at Meta, applied to the highest-stakes questions in AI safety. The forward-looking nature of ASL-4 work matches his ambition to be at the frontier of alignment science. From his Buddhist perspective, a safety case is analogous to the structured examination of one's practice -- not just claiming to be aligned (virtuous) but providing systematic evidence. His contemplative background gives him insight into the difference between genuine internal states and performed ones, which is directly relevant to the mechanistic interpretability component of these safety cases.
