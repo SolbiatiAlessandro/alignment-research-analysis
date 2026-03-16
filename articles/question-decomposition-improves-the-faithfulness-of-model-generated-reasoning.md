@@ -1,0 +1,18 @@
+# Question Decomposition Improves the Faithfulness of Model-Generated Reasoning
+**Date**: 2023
+**URL**: https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning
+
+## Summary
+This paper demonstrates that decomposing complex questions into smaller sub-questions improves the faithfulness of model-generated reasoning. When models answer sub-questions independently before composing a final answer, the resulting reasoning chain more accurately reflects the computations actually driving the model's conclusions. This approach reduces the influence of biasing features that can cause models to arrive at answers through unfaithful shortcuts, and provides a practical intervention for improving transparency in AI reasoning.
+
+## Ranking: 8/10
+This is an excellent fit for Alex. The paper provides an actionable technique for improving AI transparency and trustworthiness -- both critical Anthropic priorities. Alex's eval platform experience maps directly to building infrastructure that implements and evaluates question decomposition at scale. The decomposition approach also connects to multi-agent systems thinking: sub-questions can be seen as tasks distributed across specialized reasoning agents. The focus on practical interventions that improve alignment (not just measuring problems) aligns with Alex's desire for research that has real-world impact.
+
+## Contribution Direction
+Alex could build production systems that automatically decompose complex queries and evaluate whether decomposition improves faithfulness across different domains and model configurations. His platform engineering skills are ideal for creating the infrastructure needed to run decomposition at scale. He could extend this research by exploring hierarchical decomposition strategies inspired by multi-agent orchestration -- where different sub-questions are handled by specialized model instances or prompting strategies. His active inference background could inform principled approaches to deciding when and how to decompose questions, framing decomposition as reducing uncertainty about the true reasoning process.
+
+## Softmax Connection
+Question decomposition resonates with Softmax's interest in how complex systems emerge from simpler components. Just as Softmax studies how individual agents form aligned collectives, this paper shows how individual sub-question answers compose into more faithful overall reasoning. The approach parallels Softmax's insight from biological systems: cells (sub-questions) specialize and contribute their part, creating emergent behavior (faithful reasoning) that transcends what any single component achieves alone. The key difference is that decomposition here is imposed top-down rather than emerging organically, but it demonstrates the power of compositional approaches that Softmax champions.
+
+## Alignment with Alex's Background
+This aligns well with Alex's background. The decomposition approach mirrors contemplative traditions where complex questions are broken into more tractable inquiries -- similar to analytical meditation (vipassana) where practitioners examine experience component by component to understand the whole. Alex's technical work with agent orchestrators directly parallels the challenge of coordinating sub-question answering. His eval platform experience provides the infrastructure skills to implement and measure decomposition effectiveness. The practical, intervention-focused nature of this research matches Alex's preference for work that creates tangible improvements rather than purely theoretical advances.
