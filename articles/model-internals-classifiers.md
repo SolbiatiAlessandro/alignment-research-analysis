@@ -3,16 +3,25 @@
 **URL**: https://alignment.anthropic.com/2025/cheap-monitors/
 
 ## Summary
-This research develops lightweight classifiers that operate on model internal representations (activations, hidden states) to detect safety-relevant properties like deception, harmful intent, or alignment faking. Rather than relying on expensive external monitoring or output-only analysis, these "cheap monitors" can run on model internals in real-time with minimal computational overhead. The work demonstrates that simple linear probes trained on model activations can reliably detect certain misalignment signals, providing a scalable approach to runtime safety monitoring that complements output-based evaluation methods.
+This research develops lightweight classifiers that operate on model internal representations (activations, hidden states) to detect safety-relevant properties like deception, harmful intent, or alignment faking. These "cheap monitors" run on model internals in real-time with minimal overhead, providing scalable runtime safety monitoring.
 
-## Ranking: 7/10
-Good fit for Alex. This work bridges his evaluation infrastructure expertise with interpretability research. Building and deploying classifiers that monitor model internals at scale is an infrastructure challenge that Alex's Meta experience prepares him for, while the interpretability angle connects to understanding what models truly "think" vs. merely output.
+## Softmax Relevance Rating: 2/10
+This is surveillance infrastructure for the control paradigm. It is about watching model internals to catch misalignment -- the opposite of fostering alignment that does not need watching.
+
+## Critique: Why This Has Nothing To Do With Softmax
+Model-internals classifiers are literally monitors designed to detect when an AI system is misbehaving internally. This is the control paradigm distilled to its purest form: do not trust the agent, watch its thoughts, intervene when they go wrong. Softmax explicitly rejects this approach, arguing that control mechanisms fail as agents become more capable.
+
+The previous analysis tried to find a middle ground, arguing these classifiers "acknowledge that alignment has an internal dimension." This is a stretch. The classifiers do not care about genuine internal alignment -- they care about detecting specific activation patterns correlated with undesired behaviors. They treat model internals as evidence to be used against the model, not as a window into genuine alignment.
+
+Softmax's approach to internal alignment is fundamentally different: they want agents that have genuinely internalized cooperative goals through multi-agent RL, such that monitoring their internals would be unnecessary. Building better surveillance tools does not advance this goal. If anything, it entrenches the assumption that agents cannot be trusted and must be policed.
+
+The suggestion that this is a "bridge technology" is the weakest form of connection -- any safety tool can be called a "bridge technology." The question is whether this work contributes to organic alignment research, and the answer is clearly no. It contributes to making control-based alignment more effective, which is a different (and in Softmax's view, limited) goal.
+
+## Genuine Softmax Connection (if any)
+Minimal. One could argue that understanding model internals is valuable regardless of your alignment paradigm -- if you are building organically aligned agents, you might want to verify that internal representations reflect genuine cooperation rather than learned compliance. But the classifiers as designed are not tools for studying organic alignment; they are tools for catching bad behavior in control-aligned systems. Using them for organic alignment research would require substantial reframing.
 
 ## Contribution Direction
-Alex could contribute by building the deployment infrastructure for model-internals classifiers at production scale -- creating systems that run these monitors efficiently alongside deployed models and aggregate their signals into actionable alerts. His eval platform experience translates directly to this challenge. He could also explore using multiple specialized classifiers as a multi-agent monitoring system, where different probes check for different properties and their collective signals provide more robust safety guarantees than any single monitor.
-
-## Softmax Connection
-Model-internals classifiers represent an interesting middle ground between Softmax's organic alignment and conventional control approaches. On one hand, monitoring model internals is still a surveillance/control mechanism -- watching the model's "thoughts" to ensure compliance. On the other hand, this approach acknowledges that alignment has an internal dimension (what the model represents, not just what it outputs), which resonates with Softmax's emphasis on genuine internal alignment rather than behavioral conformity. The frame-dependent mind perspective would note that how we interpret model internals depends heavily on the interpretive frame we bring. Softmax could view cheap monitors as a bridge technology: useful while we develop truly organic alignment, but not the end goal.
+Largely unbridgeable in its current form. The underlying capability (reading model internals) could theoretically be repurposed for studying whether multi-agent RL produces genuinely cooperative internal representations. But that is a different research project from what this paper describes. As designed, this work deepens the control paradigm rather than bridging to organic alignment.
 
 ## Alignment with Alex's Background
-Good alignment. The infrastructure challenge of deploying model-internals classifiers at scale maps directly to Alex's eval platform work. The interpretability dimension connects to his interest in understanding AI systems deeply rather than treating them as black boxes. His Buddhist contemplative practice, which emphasizes observing internal states with precision and discernment, provides an interesting metaphorical lens for this work. However, this is more of an infrastructure/tooling contribution than a research-direction-setting one, which somewhat limits how much of Alex's unique perspective it leverages.
+Weak-to-moderate. The infrastructure challenge maps to Alex's eval platform skills. But this is control-paradigm tooling -- it does not engage his multi-agent RL interests, his organic alignment philosophy, or his distinctive profile. The "Buddhist contemplative observation of internal states" analogy is forced; vipassana meditation aims at liberation, not surveillance.
