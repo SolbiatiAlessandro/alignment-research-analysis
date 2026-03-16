@@ -3,16 +3,23 @@
 **URL**: https://alignment.anthropic.com/2025/automated-auditing/
 
 ## Summary
-This research develops AI agents that can automatically audit other AI systems for alignment failures, unsafe behaviors, and policy violations. The work explores how to build reliable automated auditing systems, how to evaluate their effectiveness, and what limitations exist in using AI to oversee AI. The study provides frameworks for constructing auditing agents and benchmarks for measuring their reliability, addressing the scalable oversight challenge as models become too capable for purely human review.
+This research develops AI agents that can automatically audit other AI systems for alignment failures, unsafe behaviors, and policy violations. It explores how to build reliable automated auditing systems and provides frameworks and benchmarks for measuring their reliability as a scalable oversight strategy.
 
-## Ranking: 9/10
-This is an exceptional fit for Alex. It sits at the intersection of evaluation infrastructure (his Meta specialty), multi-agent systems (his research interest), and practical alignment work. Building AI agents that evaluate other AI agents is essentially a multi-agent alignment problem -- exactly the kind of orchestration challenge Alex is drawn to and has experience with.
+## Softmax Relevance Rating: 3/10
+Despite the word "agents" in the title, this is fundamentally hierarchical surveillance infrastructure -- one agent policing another. This is precisely the control paradigm Softmax critiques.
+
+## Critique: Why This Has Nothing To Do With Softmax
+The previous analysis gave this a 9/10 by conflating "multi-agent" with "multi-agent RL for emergent cooperation." These are completely different things. Auditing agents are not cooperating entities that develop shared goals through mutual interdependence. They are inspector-inspected hierarchies -- the exact kind of "system of control or steering" that Softmax argues is doomed to fail as AI systems become more capable.
+
+Softmax's core prediction is that control-based alignment "works best when the AI is weak and you need it least, and worse and worse when it's strong and you need it most." Auditing agents are a direct instance of this: they work only as long as the audited system is less capable than the auditor. The moment the audited system is sophisticated enough to evade or fool the auditor, the entire approach collapses. This is not a bridge to organic alignment -- it is the paradigm organic alignment was invented to replace.
+
+The biological analogy offered previously (specialized cells maintaining organismal health) is misleading. Immune cells and organ cells share the same DNA, the same evolutionary origin, the same fundamental interest in organismal survival. Auditing agents and audited models share none of this. They have no mutual interdependence, no shared goals, no evolutionary co-development. The auditor is imposed from outside, not grown from within.
+
+## Genuine Softmax Connection (if any)
+Minimal. One could argue that understanding why auditing fails might motivate organic alignment research. But that is a negative connection -- this work matters to Softmax only as an example of what not to do. The research itself does not advance organic alignment ideas.
 
 ## Contribution Direction
-Alex could directly lead work on auditing agent architecture and evaluation, drawing on his years of building evaluation platforms at Meta. He could design the infrastructure that deploys auditing agents at scale, create meta-evaluations that assess auditor reliability, and build systems that orchestrate multiple specialized auditing agents working in concert. His experience with evaluation frameworks means he understands the subtleties of measurement validity, false positive/negative tradeoffs, and how to build systems that remain reliable as the targets they evaluate become more sophisticated.
-
-## Softmax Connection
-Strong synergy with Softmax's multi-agent perspective. Auditing agents can be viewed as a cooperative multi-agent system where different agents specialize in different aspects of oversight -- echoing the biological metaphor of specialized cells maintaining organismal health. However, there is a tension: automated auditing is fundamentally a hierarchical control mechanism (one agent monitoring another), whereas Softmax favors organic alignment through mutual interdependence. The deeper question is whether auditing relationships can evolve toward genuine mutual accountability rather than top-down surveillance. Alex could bring the Softmax lens to advocate for bidirectional auditing architectures where the audited system also provides feedback on the auditor.
+Largely unbridgeable. The suggestion to build "bidirectional auditing architectures" is interesting but does not arise from this research -- it would require fundamentally redesigning the auditing paradigm from scratch, which is really a different project. Alex's eval platform skills are relevant to the engineering, but contributing here means working squarely within the control paradigm.
 
 ## Alignment with Alex's Background
-Very strong alignment. This research is essentially "eval platforms for alignment" -- the direct translation of Alex's Meta work into Anthropic's alignment mission. Building and evaluating agents that evaluate other agents requires exactly the kind of systems thinking, infrastructure design, and multi-agent reasoning that Alex excels at. His Buddhist practice of careful observation and discernment also resonates with the auditing mindset. This would be a project where Alex could contribute immediately while growing into deeper alignment research.
+Moderate for the engineering dimension (eval platforms), but low for Alex's distinctive interests. This is control-paradigm infrastructure work. Alex's multi-agent RL interests, Softmax research, and organic alignment vision are not engaged by this work. It is a job he could do, not a job that leverages what makes him different.

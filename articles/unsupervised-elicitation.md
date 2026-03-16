@@ -3,16 +3,27 @@
 **URL**: https://alignment.anthropic.com/2025/unsupervised-elicitation/
 
 ## Summary
-This research develops methods for eliciting model capabilities and behaviors without requiring labeled examples or predefined categories of concern. Rather than testing models against known failure modes, unsupervised elicitation aims to discover unknown unknowns -- capabilities, behaviors, or tendencies that evaluators did not anticipate. The approach uses automated exploration techniques to systematically probe model behavior spaces, clustering and categorizing discovered behaviors without human-specified labels. This addresses a fundamental limitation of standard safety evaluations: they can only test for risks that have already been imagined.
+This research develops methods for eliciting model capabilities and behaviors without requiring labeled examples or predefined categories of concern. Using automated exploration techniques to systematically probe model behavior spaces, it aims to discover unknown unknowns -- capabilities and tendencies that evaluators did not anticipate.
 
-## Ranking: 9/10
-Excellent fit. This is essentially automated, open-ended evaluation -- directly building on Alex's eval platform expertise while addressing one of the deepest challenges in alignment: discovering failure modes you did not know to look for. The exploratory, discovery-oriented nature of this work resonates with Alex's interest in open-ended learning and exploration from the Softmax research agenda.
+## Softmax Relevance Rating: 4/10
+The open-ended exploration methodology has some conceptual overlap with Softmax's interest in exploration and intrinsic motivation, but the purpose and context are entirely different. This is exploration in service of control (find hidden dangers), not exploration in service of emergent cooperation.
+
+## Critique: Why This Has Nothing To Do With Softmax
+The previous analysis gave this a 9/10 by drawing connections between "open-ended exploration" in unsupervised elicitation and open-ended learning in Softmax's research bibliography. This conflation is misleading.
+
+Softmax's interest in open-ended learning (citing papers like "Open-Ended Learning Leads to Generally Capable Agents" and "Enhanced POET") is about agents learning to solve increasingly complex challenges in non-stationary multi-agent environments. The exploration is done BY the agents, FOR the agents, to develop their own capabilities and cooperative strategies.
+
+Unsupervised elicitation is about HUMAN EVALUATORS (or their automated proxies) exploring a model's behavior space to find hidden risks. The exploration is done TO the agent, not BY the agent. The agent is the subject of investigation, not the explorer. This is a fundamental category difference.
+
+The connection to "competency in navigating arbitrary spaces" is superficial. In Softmax's context, the agent navigates spaces to learn and grow. In unsupervised elicitation, a separate system navigates the model's behavior space to catalog risks. The mathematical tools might share some overlap (exploration algorithms, coverage metrics), but the purpose, context, and implications are entirely different.
+
+Furthermore, unsupervised elicitation is still a control-paradigm tool. Its goal is to find risks that need to be mitigated -- it is the reconnaissance phase of a control strategy. Softmax does not reject evaluation per se, but their vision is not "find all the dangerous things the agent might do and suppress them." It is "build agents that develop genuine cooperative goals through interdependence."
+
+## Genuine Softmax Connection (if any)
+There is a methodological connection, not a philosophical one. Some exploration algorithms used in unsupervised elicitation (coverage-based exploration, intrinsic motivation-like curiosity signals) share mathematical roots with exploration techniques in Softmax's RL research. If Alex were working on unsupervised elicitation, he could draw on his knowledge of RL exploration literature. But this is a shared toolbox connection, not a shared vision connection. A wrench is useful for both plumbing and auto repair, but that does not make plumbing and auto repair the same discipline.
 
 ## Contribution Direction
-Alex could lead the infrastructure and methodology development for unsupervised elicitation systems. His eval platform experience at Meta provides direct expertise in building scalable evaluation systems, and the open-ended exploration component connects to Softmax's work on exploration in non-stationary environments. He could design multi-agent elicitation systems where different explorer agents specialize in different behavioral dimensions, collectively mapping the model's behavior space more thoroughly than any single approach. He could also build the tooling to turn discovered behaviors into structured evaluations that can be tracked over time.
-
-## Softmax Connection
-Strong synergy. Softmax's research bibliography heavily features open-ended learning, exploration, and intrinsic motivation -- all core to unsupervised elicitation. The idea that you must explore strategy-space itself (not just discover strategies) directly parallels unsupervised elicitation's goal of discovering unknown unknowns. Softmax's work on "competency in navigating arbitrary spaces" is conceptually adjacent to navigating an arbitrary behavior space to find concerning capabilities. The organic alignment lens would add: rather than just finding risks to suppress, unsupervised elicitation could discover positive alignment-relevant behaviors to cultivate. The frame-dependent perspective would emphasize that what counts as "concerning" depends on the evaluator's frame, making diverse exploration even more important.
+Partially bridgeable through methodology transfer. Alex could bring RL exploration techniques to improve unsupervised elicitation algorithms. But the resulting work would still be control-paradigm evaluation infrastructure, not organic alignment research. The bridge goes one way: Softmax ideas inform the tools, but the tools do not advance Softmax's thesis.
 
 ## Alignment with Alex's Background
-Very strong alignment. This sits at the perfect intersection of Alex's eval platform expertise (scalable evaluation infrastructure), his Softmax research interests (open-ended exploration, intrinsic motivation, navigating novel spaces), and his Buddhist practice (beginner's mind, approaching phenomena without preconceptions). The research challenge of discovering what you do not know to look for requires both technical infrastructure skills and a philosophical disposition toward open-ended inquiry -- exactly the combination Alex brings.
+Moderate. Alex's eval platform expertise is directly relevant, and his knowledge of RL exploration algorithms could improve the methodology. The "beginner's mind" analogy is nice but not a research contribution. The work would use some of Alex's skills but would not engage his core interest in multi-agent cooperation and organic alignment. It is good work he could do, not the work that makes him uniquely valuable.

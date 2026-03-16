@@ -3,16 +3,25 @@
 **URL**: https://alignment.anthropic.com/2025/inverse-scaling/
 
 ## Summary
-This research identifies cases where giving models more test-time compute (more reasoning steps, longer chains of thought) actually makes their performance worse on certain tasks -- an "inverse scaling" effect for inference-time computation. While more thinking time generally helps, the study finds specific failure modes where extended reasoning leads models to overthink, second-guess correct initial intuitions, or pursue increasingly elaborate but incorrect reasoning chains. This has implications for how reasoning models are deployed and for understanding the limits of scaling test-time compute as an alignment strategy.
+This research identifies cases where giving models more test-time compute (more reasoning steps, longer chains of thought) actually worsens performance on certain tasks. While more thinking time generally helps, specific failure modes emerge where extended reasoning leads to overthinking, second-guessing correct intuitions, or pursuing elaborate but incorrect reasoning chains.
 
-## Ranking: 6/10
-Moderately relevant. This is important empirical work on understanding model behavior, and the evaluation methodology connects to Alex's expertise. However, it is primarily a capabilities/performance analysis rather than a systems-level alignment challenge. The finding is important for Alex to know about but would not be the most natural fit for his unique contribution profile.
+## Softmax Relevance Rating: 2/10
+This is a capabilities/performance analysis of single-model behavior. It has no connection to multi-agent RL, emergent cooperation, organic alignment, or any element of Softmax's specific research agenda.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This research studies how individual language models behave when given more compute at inference time. It is entirely about single-agent performance characteristics. Softmax's research program is about multi-agent reinforcement learning, emergent cooperation between agents, and organic alignment through mutual interdependence. These topics do not intersect.
+
+The previous analysis drew a connection to the Buddhist concept of "over-thinking" (papanca). This is a poetic analogy, not a research connection. You could draw Buddhist analogies to virtually any cognitive science finding -- that does not make it relevant to Softmax's specific technical program. Softmax is not a Buddhist philosophy project; it is a multi-agent RL research lab studying how cooperation emerges from interdependence. Inverse scaling in test-time compute tells us nothing about multi-agent cooperation dynamics.
+
+The claim that "alignment should be robust to varying amounts of deliberation" is a generic desideratum, not a Softmax-specific insight. Every alignment approach would agree that alignment should be robust. This does not make inverse scaling research relevant to organic alignment specifically.
+
+Softmax's research bibliography focuses on open-ended learning, multi-agent cooperation, intrinsic motivation, neural cellular automata, and active inference. None of these topics are addressed by inverse scaling research. The connection simply is not there.
+
+## Genuine Softmax Connection (if any)
+None. This is single-agent performance analysis. Softmax works on multi-agent emergent cooperation. These are different research programs studying different phenomena.
 
 ## Contribution Direction
-Alex could contribute by building systematic evaluation infrastructure to identify and catalog inverse scaling phenomena across different model families and task types. His Meta eval platform experience would be valuable for creating automated pipelines that detect when additional test-time compute degrades performance. He could also explore whether inverse scaling effects interact with alignment properties -- e.g., does more reasoning time cause models to become less aligned in certain contexts, or more likely to engage in sophisticated but misaligned reasoning?
-
-## Softmax Connection
-Interesting philosophical connection. Inverse scaling in test-time compute echoes the Buddhist concept of "over-thinking" (papanca/conceptual proliferation) -- where additional mental elaboration moves one further from clarity rather than closer to it. Softmax's frame-dependent perspective would note that more computation does not necessarily mean better frames; it can mean more entanglement in unproductive frames. The organic alignment view would suggest that alignment should be robust to varying amounts of deliberation -- a truly aligned agent should not become misaligned just because it thinks longer. This connects to the idea that alignment should be a deep property rather than a surface behavior that breaks under perturbation.
+Unbridgeable. There is no natural path from "models sometimes perform worse with more thinking time" to "agents can develop organic alignment through cooperative RL." One could imagine a very distant connection -- do agents in multi-agent environments perform worse with more deliberation? -- but this would be a new research question unrelated to both the original paper and Softmax's current program.
 
 ## Alignment with Alex's Background
-Moderate alignment. Alex's eval platform work is directly relevant to systematically studying inverse scaling, and the phenomenon connects philosophically to his Buddhist practice (the value of direct perception vs. over-elaboration). However, this is primarily empirical behavioral analysis rather than the kind of systems-level, multi-agent, or architecturally innovative work that best leverages Alex's distinctive strengths. It would be good supporting work but not a primary project focus.
+Weak. Alex's eval platform skills could be used to systematically study inverse scaling, but this does not engage his multi-agent systems expertise, his RL background, or his organic alignment interests. The Buddhist "over-thinking" analogy is personally resonant but professionally irrelevant. Any ML engineer with evaluation infrastructure experience could contribute here.
