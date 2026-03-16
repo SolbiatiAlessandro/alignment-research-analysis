@@ -3,16 +3,25 @@
 **URL**: https://www.anthropic.com/research/influence-functions
 
 ## Summary
-This earlier paper on influence functions for language models establishes methods for tracing specific model outputs back to the training data that most influenced them. The researchers demonstrate that influence functions can identify which training examples are most responsible for particular model behaviors, enabling a form of "data archaeology" for neural networks. This work lays the groundwork for understanding data attribution in LLMs and has implications for debugging, auditing, and understanding model behavior at a mechanistic level.
+This earlier influence functions paper establishes methods for tracing specific model outputs back to the training data that most influenced them. It demonstrates data archaeology for neural networks -- identifying which training examples are most responsible for particular model behaviors, with implications for debugging, auditing, and understanding model behavior mechanistically.
 
-## Ranking: 5/10
-Similar to the companion influence functions paper, this is a moderate fit for Alex. The data provenance and traceability aspects have relevance to evaluation and auditing -- areas where Alex's platform experience applies. However, the core research is more about ML methodology and interpretability infrastructure than about the alignment-science questions that most excite Alex. The connection to multi-agent systems, active inference, and organic alignment is limited, though the ability to trace model behaviors to training origins does have safety implications.
+## Softmax Relevance Rating: 1/10
+Same as its companion paper: no meaningful connection to Softmax's research program whatsoever.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This paper traces model outputs to training data using gradient-based methods. It is single-model interpretability research with no connection to organic alignment, multi-agent cooperation, emergent collective identity, or any other Softmax concept.
+
+Softmax's intellectual framework draws from biology (multicellular organisms, mycelial networks), evolutionary theory, active inference, and multi-agent RL. This paper draws from second-order optimization, Hessian approximation, and single-model debugging. There is no overlap in methods, questions, or conclusions.
+
+The previous article version invoked "dependent origination" (pratityasamutpada) as a philosophical bridge. This is the kind of forced analogy that obscures rather than illuminates. Dependent origination is a metaphysical claim about the interconnectedness of all phenomena. Influence functions are a numerical method for approximating the effect of removing a training example on a loss function. Noting that both involve "causes and conditions" is like noting that plumbing and philosophy both involve "flow."
+
+The paper is also firmly in the control paradigm: its purpose is to help humans understand and debug model behavior from the outside, which is exactly the kind of oversight-based approach that Softmax argues will fail as models become more capable.
+
+## Genuine Softmax Connection (if any)
+None.
 
 ## Contribution Direction
-Alex could help build production-grade influence function infrastructure that makes these techniques accessible to alignment researchers at Anthropic. His Meta eval platform experience positions him well for creating scalable tools that compute training data attributions on demand, enabling rapid diagnosis of problematic model behaviors. He could connect this to alignment evaluation by building systems that trace safety-relevant behaviors (refusals, helpfulness, honesty) back to their training data origins, helping researchers understand whether desired behaviors emerge from the right training signals.
-
-## Softmax Connection
-There is a philosophical parallel between tracing model outputs to training data and Softmax's interest in understanding how agents develop their values and behaviors. In biological systems, an organism's behavior emerges from the interplay of genetics and experience; influence functions provide a computational analog for AI. Softmax's emphasis on understanding "how larger systems comprising independent parts develop emergent properties" connects to the question of how individual training examples compose into coherent model behavior. However, the mechanistic focus of influence functions contrasts with Softmax's more holistic, process-oriented view of alignment.
+Unbridgeable. This is infrastructure for the control paradigm. It helps humans monitor and audit models. Softmax's position is that this approach is fundamentally limited.
 
 ## Alignment with Alex's Background
-This aligns modestly with Alex's background. The engineering infrastructure required to make influence functions practical at scale matches his Meta platform skills. However, the research direction itself is more about ML mechanics than the alignment philosophy that animates Alex's golden thread. The Buddhist concept of dependent origination (pratityasamutpada) -- that everything arises from causes and conditions -- provides an interesting philosophical frame for data attribution work, but Alex would likely find more resonance in research that directly engages with how AI systems develop genuine understanding and values rather than tracing mechanical causation through training data.
+Alex could contribute engineering skills to influence function infrastructure, but this is not aligned with his stated interests in organic alignment, multi-agent systems, or bridging spiritual insight with alignment research.
