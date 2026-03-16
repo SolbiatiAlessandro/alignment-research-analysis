@@ -3,16 +3,25 @@
 **URL**: https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai
 
 ## Summary
-This paper investigates whether Constitutional AI (CAI) works better with specific, detailed principles or shorter, more general ones. The researchers find that surprisingly, shorter and more general constitutions can perform comparably or even better than highly specific ones, suggesting that language models can internalize broad ethical principles and apply them flexibly across contexts. The work explores how the granularity and framing of constitutional principles affects the resulting model behavior in terms of both harmlessness and helpfulness.
+This paper investigates whether Constitutional AI works better with specific, detailed principles or shorter, more general ones. The finding is that shorter, more general constitutions can perform comparably or better than highly specific ones, suggesting LLMs can internalize broad ethical guidelines and apply them flexibly.
 
-## Ranking: 7/10
-This is a strong fit for Alex. The paper directly investigates how AI systems internalize values -- a question that bridges between Anthropic's current constitutional approach and Softmax's organic alignment vision. Alex's eval platform experience at Meta means he understands how to measure behavioral differences across configurations, and this research is fundamentally about evaluating the impact of different alignment specifications. The constitutional AI framework is a core Anthropic priority, making contributions here directly relevant for a team position.
+## Softmax Relevance Rating: 3/10
+Superficial connection at best. This paper optimizes the knobs on a control-paradigm system. Whether the constitution has 5 rules or 50 rules, it is still a constitution -- a set of externally imposed constraints that the model must follow. Softmax's thesis is that this entire paradigm is wrong.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This paper is entirely about tuning the control mechanism. Constitutional AI is the textbook example of what Softmax explicitly rejects: hierarchical, rule-based alignment imposed from the outside. The paper asks "which rules work best?" -- Softmax asks "why are you using rules at all?"
+
+The finding that general principles work as well as specific ones does NOT validate organic alignment. A model following the general instruction "be ethical" is still following an instruction. It has not developed alignment through shared goals, mutual interdependence, or evolutionary pressure toward cooperation. There is no multi-agent dynamic, no emergent cooperation, no self-organizing alignment process. The model is a single agent being told what to do by human-written rules, and the paper measures how well it obeys.
+
+Softmax's critique is explicit: control-based alignment "works best when the AI is weak and you need it least, and worse and worse when it's strong and you need it most." This paper does not address that fundamental objection. It just makes the control lever slightly more elegant.
+
+The argument that "general principles are more organic" confuses abstraction with emergence. A general rule is still a rule. Organic alignment in Softmax's framework arises from agents co-evolving in shared environments, not from a human writing a shorter list of dos and don'ts.
+
+## Genuine Softmax Connection (if any)
+Minimal. One could argue that the success of general principles hints that models have some capacity for flexible ethical reasoning, which is a precondition for organic alignment. But this is several leaps of inference away from anything Softmax actually studies. Softmax works on multi-agent RL in game-like worlds. This paper works on single-model instruction-following with constitutions. The research paradigms share almost nothing methodologically.
 
 ## Contribution Direction
-Alex could contribute by designing systematic evaluation frameworks to measure the behavioral impact of different constitutional principle formulations at scale -- leveraging his Meta eval platform expertise. He could build automated pipelines that test constitutions across diverse scenarios, measuring not just safety metrics but emergent behavioral patterns. His multi-agent systems interest could extend this to studying how different constitutional specifications affect model behavior in multi-turn, multi-agent interactions where principle application becomes more nuanced.
-
-## Softmax Connection
-There is a productive tension here. Constitutional AI represents exactly the kind of "hierarchical control" approach that Softmax critiques -- imposing explicit rules from above. However, the finding that general principles work as well as specific ones actually moves toward Softmax's vision: a model that has internalized broad values and applies them flexibly resembles organic alignment more than one following rigid rules. The question of whether a model can "understand" a general principle and apply it contextually parallels Softmax's interest in agents that develop alignment through understanding rather than constraint. This paper could be read as evidence that even within a constitutional framework, the most effective approach converges toward something more organic.
+The gap between this work and Softmax is wide. To bridge it, one would need to ask: "What if instead of writing principles for models to follow, we created multi-agent environments where models develop their own principles through interaction?" That is a completely different research program from what this paper pursues, and it is not clear this paper's findings inform that program at all.
 
 ## Alignment with Alex's Background
-This aligns moderately well with Alex's golden thread. The research asks how deeply AI systems can internalize values rather than merely following rules -- a question that resonates with Buddhist practice, where ethical behavior ideally emerges from understanding (prajna) rather than external commandments. Alex's evaluation infrastructure experience is directly applicable to measuring the effects of different principle formulations. The tension between specific rules and general understanding mirrors the Buddhist distinction between vinaya (specific monastic rules) and the deeper wisdom that makes rules unnecessary. Alex could bring a unique perspective on how general principles enable more authentic alignment.
+Alex's eval platform experience is relevant to measuring constitutional AI effectiveness, but this is standard Anthropic work, not Softmax-adjacent work. The connection to Buddhism (general wisdom vs. specific rules) is a literary analogy, not a research connection.

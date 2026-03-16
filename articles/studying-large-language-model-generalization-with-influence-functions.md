@@ -3,16 +3,23 @@
 **URL**: https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions
 
 ## Summary
-This paper scales influence functions to large language models to understand how individual training examples affect model predictions. The researchers develop efficient approximation methods to compute influence scores at scale, enabling analysis of which training data points most strongly affect model outputs. Key findings include that influential examples often share semantic or structural patterns with test queries rather than surface-level similarity, revealing how LLMs generalize beyond memorization. The work provides tools for understanding data attribution, detecting memorization, and studying generalization mechanisms.
+This paper scales influence functions to large language models to understand how individual training examples affect model predictions. The researchers develop efficient approximations to compute influence scores at scale, finding that influential examples share semantic or structural patterns with test queries rather than surface-level similarity, revealing generalization mechanisms in LLMs.
 
-## Ranking: 5/10
-This is a moderate fit for Alex. While influence functions are a powerful interpretability and debugging tool, the work is primarily about understanding training data effects on model behavior -- more of a core ML research direction than an alignment research direction that aligns with Alex's specific interests. Alex's eval platform background is somewhat relevant for building infrastructure around influence function computation, but the research requires deep expertise in optimization theory and second-order methods that are not central to his current skillset. The connection to organic alignment and multi-agent systems is relatively weak.
+## Softmax Relevance Rating: 1/10
+This has essentially nothing to do with Softmax. It is pure ML methodology research about training data attribution for single models.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This paper is about computing Hessian-vector products to trace how individual training examples affect a single model's predictions. It has no multi-agent component, no emergent cooperation, no biological inspiration, no critique of control-based alignment, no organic alignment mechanism, and no connection to any of the research areas Softmax cites as inspirational (active inference, free energy principle, neural cellular automata, multi-agent RL, open-ended learning).
+
+Softmax's research inspiration list includes work on emergent cooperation, causal emergence, intrinsic motivation, and hierarchical RL. Influence functions appear nowhere in their intellectual lineage. The methodological gap is total: influence functions are a tool for understanding single-model training dynamics through second-order optimization theory. Softmax studies how multiple agents co-evolve alignment through interaction.
+
+The previous version of this article claimed a connection via "how experience shapes an agent's values" -- drawing an analogy between training data influence and biological development. This is a stretch so extreme it collapses under its own weight. Training data attribution via influence functions is a mechanical, linear approximation of gradient interactions. Biological development involves non-stationary, open-ended, multi-scale processes. These share the word "influence" and nothing else.
+
+## Genuine Softmax Connection (if any)
+None. This is pure ML interpretability tooling with no philosophical or methodological overlap with organic alignment research.
 
 ## Contribution Direction
-Alex could contribute by building scalable infrastructure for computing and analyzing influence functions across large model families, leveraging his platform engineering skills from Meta. He could create evaluation dashboards that help researchers quickly understand which training data influences specific model behaviors -- particularly alignment-relevant behaviors like refusals or helpfulness. His interest in agent systems could extend this to studying how training data influences emerge differently when models are deployed as agents in interactive settings versus static question-answering.
-
-## Softmax Connection
-The connection to Softmax's organic alignment philosophy is indirect but present. Understanding how individual training examples shape model behavior speaks to the question of how "experience" shapes an agent's values and responses -- analogous to how individual experiences shape a biological organism's development. Softmax's interest in the "formation of functional wholes" from individual parts has a parallel here: influence functions reveal how individual data points contribute to emergent model capabilities. However, this is a stretch -- the paper is fundamentally about ML methodology rather than alignment philosophy.
+Unbridgeable. To connect this to Softmax, you would need to use influence functions to study how individual agents' training data affects emergent multi-agent cooperation patterns. This is theoretically conceivable but so far removed from this paper's actual contribution that it constitutes a new research program, not a bridge.
 
 ## Alignment with Alex's Background
-This paper is less aligned with Alex's golden thread than others. The technical content is deep ML optimization research, which is adjacent to but not central to Alex's focus on organic alignment and bridging spiritual insight with AI. His eval platform experience provides relevant infrastructure skills, but the core research questions here (how to efficiently approximate Hessian-vector products at scale, how to interpret influence patterns) are more specialized ML theory than the alignment-focused work Alex aspires to. This would be a supporting capability rather than a primary research direction for him.
+Alex's platform engineering skills could help build influence function infrastructure, but this is specialized ML optimization research that sits outside his core interests in organic alignment, multi-agent systems, and active inference.
