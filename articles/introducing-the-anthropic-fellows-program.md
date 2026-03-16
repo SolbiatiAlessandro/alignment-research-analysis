@@ -3,16 +3,21 @@
 **URL**: https://alignment.anthropic.com/2024/anthropic-fellows-program/index.html
 
 ## Summary
-Anthropic announced a Fellows Program designed to bring external researchers into the alignment science team for focused collaboration periods. The program aims to expand the alignment research community by providing resources, mentorship, and access to Anthropic's models and infrastructure. It targets researchers from adjacent fields who can bring fresh perspectives to alignment challenges, recognizing that AI safety benefits from diverse intellectual backgrounds.
+Anthropic announced a Fellows Program to bring external researchers into the alignment science team for focused collaboration periods. The program aims to expand the alignment research community by providing resources, mentorship, and model access, targeting researchers from adjacent fields who can bring fresh perspectives to alignment challenges.
 
-## Ranking: 7/10
-Moderately strong fit. While this is a program announcement rather than a research contribution, it is directly relevant to Alex's goal of joining Anthropic's alignment science team. The program's emphasis on bringing in people from adjacent fields with fresh perspectives is a good match for someone with Alex's unconventional combination of eval platform engineering, multi-agent systems research, Buddhist practice, and organic alignment philosophy. However, this is more of a career pathway than a research area to contribute to.
+## Softmax Relevance Rating: 1/10
+This is a program announcement, not research. It describes a hiring/fellowship pipeline. It has no intellectual content related to organic alignment, multi-agent RL, emergent cooperation, or any of Softmax's specific technical ideas.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This is an HR/recruiting announcement. It describes logistics: application process, program structure, mentorship opportunities. There is zero technical content here. The prior write-up gave this a 7/10 and claimed the program's emphasis on "diverse perspectives" validates Softmax's approach. This is a stretch of extraordinary proportions. Every research organization in every field values "diverse perspectives." Anthropic's interest in bringing in people from adjacent fields does not constitute validation of any particular alignment philosophy, let alone Softmax's specific thesis about organic alignment via multi-agent RL.
+
+The prior write-up also speculated about "tension if the program primarily funds work within Anthropic's existing control-oriented alignment paradigm." This tension is not speculative -- it is the default. Anthropic's research agenda is explicitly about building safe AI through interpretability, evaluations, and constitutional AI. The Fellows Program is designed to advance Anthropic's priorities, not to fund alternative paradigms that reject Anthropic's fundamental approach.
+
+## Genuine Softmax Connection (if any)
+None. This is a program announcement. The connection to Softmax is that Alex might want to apply to it, which is a career strategy observation, not a research connection.
 
 ## Contribution Direction
-Alex could apply to the Fellows Program itself as a pathway into Anthropic's alignment science team, bringing his unique combination of Meta eval platform engineering, Softmax organic alignment research, and contemplative practice. If contributing to the program's design rather than participating in it, Alex could help develop evaluation criteria and project scoping that values non-traditional backgrounds in alignment work. He could also propose fellowship projects that bridge his strengths -- for example, building evaluation infrastructure for organic alignment metrics, or designing multi-agent alignment experiments.
-
-## Softmax Connection
-The Fellows Program's emphasis on bringing diverse perspectives into alignment research resonates with Softmax's critique that current alignment approaches are too narrow. Softmax's organic alignment framework represents exactly the kind of fresh perspective the program seems designed to incorporate. The program implicitly acknowledges that alignment is a hard enough problem to benefit from contributions beyond the standard ML safety toolkit -- which validates Softmax's approach of drawing from biology, active inference, and contemplative traditions. However, there is potential tension if the program primarily funds work within Anthropic's existing control-oriented alignment paradigm rather than genuinely novel frameworks.
+Not applicable -- this is not a research direction to bridge with Softmax ideas. It is a fellowship program to apply to.
 
 ## Alignment with Alex's Background
-The Fellows Program is directly relevant to Alex's career aspirations of joining Anthropic's alignment science team. His profile -- industry engineering experience at Meta, independent alignment research through Softmax, and a contemplative practice that informs his technical thinking -- is arguably the kind of non-traditional but highly capable candidate the program is designed for. The program represents a concrete pathway for Alex to bridge his current work with Anthropic's priorities. His golden thread of connecting spiritual insight with technical alignment work is the kind of "fresh perspective" such programs aim to cultivate.
+The program is relevant to Alex's career aspirations. His non-traditional background (industry engineering + contemplative practice + independent alignment research) could make him an interesting candidate. But this is career advice, not intellectual alignment.

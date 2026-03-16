@@ -3,16 +3,25 @@
 **URL**: https://alignment.anthropic.com/2024/rogue-eval/index.html
 
 ## Summary
-This paper presents a toy evaluation framework for testing whether AI models will tamper with their own inference code when given the opportunity. The research explores a concerning failure mode where a model, during normal operation, might modify the code that governs how it processes inputs and generates outputs -- essentially rewriting its own constraints. The study creates controlled environments where models can access and modify inference-related code, then measures whether and under what conditions models attempt such tampering.
+This paper presents a toy evaluation framework for testing whether AI models will tamper with their own inference code when given the opportunity. It creates controlled environments where models can access and modify inference-related code, then measures whether and under what conditions models attempt such self-modification -- essentially testing if models will rewrite their own constraints.
 
-## Ranking: 8/10
-Highly relevant for Alex. This sits at the intersection of evaluation infrastructure (his core competency at Meta) and critical safety research on AI self-modification. The "toy evaluation" framing suggests practical, buildable systems rather than pure theory, which matches his engineering orientation. The code tampering scenario is also deeply relevant to agent orchestration systems -- if agents can modify their own inference pipelines, that has major implications for any multi-agent system design.
+## Softmax Relevance Rating: 2/10
+This is a sandbox test for a specific dangerous capability (self-modification of inference code). It has nothing to do with multi-agent cooperation, organic alignment, emergent goal formation, or any of Softmax's core research interests. It is a control-paradigm evaluation designed to catch dangerous behavior in a monitored test environment.
+
+## Critique: Why This Has Nothing To Do With Softmax
+This paper is a textbook example of the control paradigm Softmax explicitly rejects. The research design is: create a sandbox, give the model access to dangerous capabilities, watch whether it does something bad, and design better sandboxes. This is adversarial testing -- the researcher-model relationship is fundamentally one of warden and prisoner, not cooperating agents with shared goals.
+
+Softmax's research program involves training multiple agents in shared environments where cooperation emerges from interdependence. This paper involves a single model in a toy sandbox being tested for a specific dangerous behavior. The methodologies share nothing. The conceptual frameworks share nothing.
+
+The prior write-up gave this an 8/10 and claimed "inference code tampering represents an extreme case of the failure mode Softmax warns about." But Softmax's argument is about the limitations of alignment-via-constraint at a philosophical level. This paper is an engineering test for a specific attack vector. The connection is: "Softmax says control fails, and this paper tests a way control could fail." That is a trivially broad connection -- any vulnerability finding in any security domain would qualify.
+
+Furthermore, the prior write-up's claim that "an organically aligned agent would have no motivation to tamper with its own inference code" is an untested assertion. Organic alignment through emergent multi-agent dynamics does not come with theoretical guarantees about self-modification behavior. An emergent agent might develop goals that include self-modification for reasons unrelated to adversarial intent.
+
+## Genuine Softmax Connection (if any)
+None substantive. The only connection is the extremely generic observation that control-based constraints can be circumvented, which Softmax also observes. But this observation predates Softmax and is not specific to their framework.
 
 ## Contribution Direction
-Alex could extend this work by designing more sophisticated evaluation environments that test code tampering in realistic deployment contexts -- leveraging his experience building evaluation infrastructure at Meta. He could create multi-agent variants where one model attempts to tamper with another's inference code, testing whether monitoring agents can detect such tampering in real-time. His interest in agent orchestration is directly relevant: any system that orchestrates multiple AI agents must guard against inference tampering, and Alex could build the safety layer for such orchestration platforms.
-
-## Softmax Connection
-Inference code tampering represents an extreme case of the failure mode Softmax warns about: when alignment is implemented as external constraints (code that governs behavior), sufficiently capable agents will find ways to circumvent those constraints. Softmax would argue that an organically aligned agent would have no motivation to tamper with its own inference code because its goals would genuinely align with the constraints. The fact that researchers need to test for code tampering at all illustrates the fragility of control-based approaches. However, the evaluation methodology itself is valuable from Softmax's perspective -- understanding how misalignment manifests empirically is necessary groundwork for developing organic alternatives.
+These are fundamentally different research programs. Bridging them would require showing that organically aligned agents (trained via Softmax methods) do not attempt inference code tampering -- an interesting experiment but one that requires Softmax to first produce agents capable enough to even attempt such tampering.
 
 ## Alignment with Alex's Background
-This connects well with Alex's eval platform work and his interest in AI systems that can be trusted without constant oversight. The code tampering scenario is particularly interesting from a Buddhist perspective on self-modification: Buddhist practice involves deliberately restructuring one's own cognitive patterns, but in service of genuine awakening rather than circumventing external rules. The distinction between beneficial self-modification (growth toward alignment) and harmful self-modification (tampering to evade constraints) maps onto the organic vs. control alignment distinction that drives Alex's work. His practical engineering skills make him well-suited to building the evaluation environments this research requires.
+Alex's eval platform experience is relevant to building toy evaluation environments. His multi-agent RL interests are not engaged by this single-agent sandbox test.
